@@ -1,0 +1,43 @@
+import pandas as pd
+import numpy as np
+
+data={"name":["ali","omar","sara","mohamed"],
+    "department":["IT","HR";"IT","HR"],
+    "AGE":["24","26","22","28"],
+    "Salary":["4000","4500","3500","5000"]}
+df=pd.DataFrame(data)
+print(df)
+X=df[["AGE"]]
+Y=df[["Salary"]]
+x=X.to_numpy()
+y=Y.to_numpy()
+
+class salarymodelSVD():
+    def __init__(self):
+        self.weights=None
+        self.bias=None
+    def  fit(self,x,y):
+        X_b=np.c_[np.ones((len(x),1)),x]
+        theta=np.linalg.pinv(X_b)@y
+        self.weights=theta[1]
+        self.bias=theta[0]
+    def linearRegression(self,x):
+        return self.weights*x+self.bias
+    def preduct(self,x):
+        return self.linearRegression(x)
+
+
+Model=salarymodelSVD()
+Model.fit(x,y)
+print("weights:",Model.weights)
+print("bias:",Model.bias)
+
+Model.preduct(x)
+new_x=np.array([[38],[46],[32]])
+preductins=Model.preduct(new_x)
+print("preductios:",preductins)
+
+
+        
+    
+
