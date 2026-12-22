@@ -1,1 +1,19 @@
-# Numerical Linear Algebra & Machine Learning From Scratch A pure Python and NumPy implementation of core linear algebra decompositions and machine learning algorithms built from mathematical first principles—without relying on high-level ML wrappers. ## Core Implementations - **Linear Regression via SVD (`linear_regression_scratch.py`):** Object-oriented (`fit`/`predict`) regression engine solving the normal equations via the Moore-Penrose Pseudoinverse for numerical stability under multicollinearity. - **Matrix Decompositions & Solvers (`Adv_oper_matrix.py`):** Practical verification of Singular Value Decomposition ($A = U \Sigma V^T$), Eigenvalue equivalence ($A^T A$), QR decomposition, and Least Squares optimization (`lstsq`). - **Statistical & Matrix Operations (`ope_matrix.py`, `matu_operations numpy.py`):** Normal distribution simulations, determinant/rank stability checks, and vectorized matrix filtering. ## Mathematical Foundation Instead of standard matri
+# End-to-End Data & Machine Learning Pipelines
+
+Applied data engineering and machine learning pipelines built from scratch in **Python**, **Pandas**, and **NumPy**—bridging raw tabular data processing with linear algebra-based predictive modeling.
+
+## Projects Included
+
+### 1. Pandas-to-SVD Linear Regression Pipeline (`Pandas_to_ML_pipeline.py`)
+- **Data Structuring & Extraction:** Organizes raw tabular records using `Pandas DataFrames` and converts feature/target columns into vectorized `NumPy` arrays.
+- **Object-Oriented Predictive Engine (`salarymodelSVD`):** Encapsulates training (`fit`) and inference (`predict`) workflows using the Moore-Penrose Pseudoinverse ($\theta = X^+ y$) to predict continuous values on unseen real-world inputs.
+
+## Tech Stack
+- **Language:** Python 3
+- **Data Manipulation:** Pandas
+- **Numerical Computing:** NumPy (`numpy.linalg`)
+
+
+On Fri, Dec 18, 2026, 17:01 Younes Youness <younesyounesrodri@gmail.com> wrote:
+
+
